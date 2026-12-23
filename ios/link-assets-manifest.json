@@ -1,0 +1,69 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/FugazOne-Regular.ttf",
+      "sha1": "09d64ef3d7f00e5fea947f889388396b1bed7bc6"
+    },
+    {
+      "path": "src/assets/fonts/Karla-Bold.ttf",
+      "sha1": "c245d7154645d1791c428999cabdfb4a31a30975"
+    },
+    {
+      "path": "src/assets/fonts/Karla-BoldItalic.ttf",
+      "sha1": "f549406fe1effb81ffdcab6bb4e8a6569c96bb15"
+    },
+    {
+      "path": "src/assets/fonts/Karla-ExtraBold.ttf",
+      "sha1": "3e6224d71339328e7236a0f4346b06b1167269a3"
+    },
+    {
+      "path": "src/assets/fonts/Karla-ExtraBoldItalic.ttf",
+      "sha1": "a225924b9de914f8a7b09ab259d1b5bf573b6e5f"
+    },
+    {
+      "path": "src/assets/fonts/Karla-ExtraLight.ttf",
+      "sha1": "459d0d6b3e7f37df67212506288212811cff419a"
+    },
+    {
+      "path": "src/assets/fonts/Karla-ExtraLightItalic.ttf",
+      "sha1": "395bcc5911045c27e0aef245f25d016354336b48"
+    },
+    {
+      "path": "src/assets/fonts/Karla-Italic.ttf",
+      "sha1": "e04c25c85d26ae1dc90747e84e3c09195c7effb8"
+    },
+    {
+      "path": "src/assets/fonts/Karla-Light.ttf",
+      "sha1": "fd8cef342ba80a9b76d1cd625b1c1c39367cd09f"
+    },
+    {
+      "path": "src/assets/fonts/Karla-LightItalic.ttf",
+      "sha1": "3466087086827186cbeb37661acadf28b59d6898"
+    },
+    {
+      "path": "src/assets/fonts/Karla-Medium.ttf",
+      "sha1": "3f3f1193b97958591746ab118961a6e2398ddcd2"
+    },
+    {
+      "path": "src/assets/fonts/Karla-MediumItalic.ttf",
+      "sha1": "6d2f1bdf7c76b711c7621f0f3d3ec9653c5cbed4"
+    },
+    {
+      "path": "src/assets/fonts/Karla-Regular.ttf",
+      "sha1": "ced42259c9a4635b123be76f4ba77144c1fef573"
+    },
+    {
+      "path": "src/assets/fonts/Karla-SemiBold.ttf",
+      "sha1": "cded61a36de820c93670ed222b68b0ecddba1628"
+    },
+    {
+      "path": "src/assets/fonts/Karla-SemiBoldItalic.ttf",
+      "sha1": "df6deffdc16fe14667602addfc144f4655a7e06f"
+    },
+    {
+      "path": "src/assets/fonts/OFL.txt",
+      "sha1": "d1e05a79e0dbab125f8c9c62ce3547aa8b185fd9"
+    }
+  ]
+}

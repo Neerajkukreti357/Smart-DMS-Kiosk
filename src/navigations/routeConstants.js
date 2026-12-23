@@ -1,0 +1,18 @@
+export const routesConstants = {
+  theme1: "screen1",
+  theme2: "screen2",
+  theme3: "screen3",
+  // theme4: "screen4",
+  theme5: "screen4",
+  theme6: "screen5",
+  theme7: "screen6",
+  theme8: "screen7",
+  theme9: "screen8",
+  theme10: "screen9",
+  makeDonations: "MakeDonations",
+  slotwithDates: "SlotWithDates",
+  fundRaiseDetail: "FundRaiseDetail",
+  allDonationCategories: "AllDonationCategories",
+  newScreen: "NewScreen",
+  newsLetter: "NewsLetter",
+};
